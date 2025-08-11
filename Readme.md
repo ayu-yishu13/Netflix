@@ -1,13 +1,10 @@
-<h1 align="center">
-<pre>
-███╗   ██╗███████╗████████╗███████╗██╗     ██╗██╗  ██╗███████╗
-████╗  ██║██╔════╝╚══██╔══╝██╔════╝██║     ██║██║ ██╔╝██╔════╝
-██╔██╗ ██║█████╗     ██║   █████╗  ██║     ██║█████╔╝ █████╗  
-██║╚██╗██║██╔══╝     ██║   ██╔══╝  ██║     ██║██╔═██╗ ██╔══╝  
-██║ ╚████║███████╗   ██║   ███████╗███████╗██║██║  ██╗███████╗
-╚═╝  ╚═══╝╚══════╝   ╚═╝   ╚══════╝╚══════╝╚═╝╚═╝  ╚═╝╚══════╝
-</pre>
-</h1>
+<h1 align="center">🎬 Netflix UI Mini Projects</h1>
+
+<p align="center">
+  <a href="https://netflix-nu-vert.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-Netflix%20UI-red?style=for-the-badge&logo=netflix&logoColor=white" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5&logoColor=white" />
@@ -17,18 +14,27 @@
 
 <p align="center">
   <b>Two sleek Netflix-inspired designs built using HTML, CSS & JavaScript</b>  
-  <br>
-  <img src="https://media.giphy.com/media/JQp3mCpQzGL0k/giphy.gif" width="200" />
+</p>
+
+---
+
+## 📸 Project Preview
+
+<p align="center">
+  <!-- Replace below with your actual image URLs -->
+  <img src="1.png" alt="Netflix Login Preview" width="400"/>
+  <img src="2.png" alt="Netflix Intro Preview" width="400"/>
+  <img src="3.png" alt="Netflix Intro Preview" width="400"/>
 </p>
 
 ---
 
 ## ✨ Projects in this Repo
 
-| Folder | Description | Preview |
-|--------|-------------|---------|
-| 🎥 **netflix-intro** | Animated Netflix intro screen with smooth transitions & logo effects. | <img src="https://media.giphy.com/media/6brH8dM3zeMyA/giphy.gif" width="200"/> |
-| 🔑 **netflix-login** | Stylish login page UI inspired by Netflix's design language. | <img src="https://media.giphy.com/media/U6WEeprWbSDiI/giphy.gif" width="200"/> |
+| Folder | Description |
+|--------|-------------|
+| 🎥 **netflix-intro** | Animated Netflix intro screen with smooth transitions & logo effects. |
+| 🔑 **netflix-login** | Stylish login page UI inspired by Netflix's design language. |
 
 ---
 
@@ -55,13 +61,10 @@
 │
 └── README.md
 
-yaml
-Copy
-Edit
 
 ---
 
-## 🎯 How to Run
+## 🎯 How to Run Locally
 1. Clone the repo  
    ```bash
    git clone https://github.com/your-username/netflix-ui-mini-projects.git
@@ -70,8 +73,6 @@ Open any folder (netflix-intro or netflix-login) in your editor.
 Open index.html in your browser.
 (No server required!)
 
-🖤 UI Sneak Peek
-<p align="center"> <img src="https://media.giphy.com/media/l0HlPjezGYq5lGZeQ/giphy.gif" width="400"> </p>
 💡 Inspiration
 Inspired by Netflix's original branding & animations — rebuilt for learning and UI practice.
 
